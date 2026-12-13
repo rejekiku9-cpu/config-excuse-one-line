@@ -1,3 +1,5 @@
+# Writes a 125-character joke about separation of concerns to /output/entry.txt
+
 LINE = "The agent cited separation of concerns: the code says hello, the 400-line config file worries whether the world said it back."
 
 import os
